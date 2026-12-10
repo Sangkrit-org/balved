@@ -2,7 +2,7 @@
 
 **अक्षर से एआई तक · From Alphabets to AI**
 
-यह किण्डल पुस्तक *बालवेद* (हिन्दी) और उसके अंग्रेज़ी संस्करण *Balved* का साथी कोड-सङ्ग्रह है। पुस्तक "ॐ सांकृतम्" ई-पाठ्य पुस्तक श्रृंखला की दूसरी कड़ी है; लेखक राजेन्द्र कुमार पाण्डेय, प्रकाशक सांकृत ([sangkrit.org](https://sangkrit.org))।
+यह किण्डल पुस्तक *बालवेद* (हिन्दी) और उसके अंग्रेज़ी संस्करण *Balved* का साथी कोड-सङ्ग्रह है। पुस्तक "ॐ सांकृतम्" ई-पाठ्य पुस्तक श्रृंखला की तीसरी कड़ी है; लेखक राजेन्द्र कुमार पाण्डेय, प्रकाशक सांकृत ([sangkrit.org](https://sangkrit.org))।
 
 Companion code for the Kindle book *Balved* (Hindi) and its English edition, part of the "Om Sangkritam" series by Rajendra Kumar Pandey ([sangkrit.org](https://sangkrit.org)).
 
