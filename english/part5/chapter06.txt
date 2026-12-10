@@ -1,0 +1,6 @@
+# Grammar rules (BNF), not Python: for reading
+
+<sentence> ::= <subject> <object> <verb>
+<subject>  ::= "Rohan" | "Rashmi"
+<object>   ::= "fruit" | "book"
+<verb>     ::= "brings" | "reads"
