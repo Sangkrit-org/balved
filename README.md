@@ -24,6 +24,12 @@ python path12.py
 
 आगे की राह : [बुद्धिवेद](https://github.com/Sangkrit-org/buddhived) · Next: Buddhived.
 
+## एआई शिक्षा प्रणाली ॐ · Part of Om
+
+यह भण्डार एआई शिक्षा प्रणाली "ॐ सांकृतम्" का भाग है। ग्यारह पुस्तकों की पूरी श्रृंखला का केन्द्र एआई शिक्षक ॐ है : [Sangkrit-org/om](https://github.com/Sangkrit-org/om)। बालवेद का संचालक सूत्र है : **सोचो जैसे कम्प्यूटर**।
+
+This repository is part of the AI education system "Om Sangkritam"; the hub of the whole eleven-book series is the AI teacher Om: [Sangkrit-org/om](https://github.com/Sangkrit-org/om).
+
 ## लाइसेंस · License
 
 कोड **MIT** लाइसेंस में है (`LICENSE`)। पुस्तक का पाठ इस रिपॉज़िटरी में नहीं है और उसके सर्वाधिकार सुरक्षित हैं। · Code is MIT-licensed; the book text is not included.
