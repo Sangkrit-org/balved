@@ -6,7 +6,7 @@
 def namaste(naam):
     print("नमस्ते,", naam, "! ॐ सांकृतम्!")
  
-namaste("रोहण")
+namaste("अग्नि")
 namaste("रश्मि")
 
 def kshetraphal(lambai, chaudai):
